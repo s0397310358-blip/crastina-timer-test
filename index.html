@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Crastina — The Art of Blank Rituals</title>
+  <meta name="description" content="Crastina 為願意從匆忙中抽離的人打造一個喘息的空間。按下 CRASTINA，開始你的 Blank Ritual。">
+  <meta property="og:title" content="Crastina — The Art of Blank Rituals" />
+  <meta property="og:description" content="主動暫停，是你的權利。Press CRASTINA, Start #BlankRitual。" />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#0a0a0a" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='black'/><text x='50' y='60' font-size='50' text-anchor='middle' fill='white'>c</text></svg>">
+  <link rel="preload" href="./style.css" as="style">
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo">crast<span class="accent">i</span>na</h1>
+      <p class="tagline">Leave it blank — Awaken your rhythm.</p>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero / Timer CTA -->
+    <section class="hero">
+      <div class="container">
+        <h2>Crastina — The Art of Blank Rituals</h2>
+        <p>主動暫停：是你的權利。按下 <b>CRASTINA</b>，開始你的 <b>#BlankRitual</b>。</p>
+
+        <div class="timer-card" role="group" aria-label="Crastina Timer">
+          <div id="display" class="display" aria-live="polite">25:00</div>
+          <div class="controls">
+            <button id="startBtn" class="btn primary" aria-label="開始或暫停">開始</button>
+            <button id="resetBtn" class="btn outline" aria-label="重置">重置</button>
+            <select id="preset" class="select" aria-label="時間預設">
+              <option value="25">專注 25</option>
+              <option value="15">喘息 15</option>
+              <option value="5">微停 5</option>
+              <option value="0">自訂</option>
+            </select>
+            <input id="custom" class="input" type="number" min="1" max="240" placeholder="分鐘" aria-label="自訂分鐘數">
+          </div>
+          <p class="hint">模式說明：<br>
+            專注模式：果斷放下干擾；<br>
+            休息模式：沉澱重整，無需解釋你的安靜。
+          </p>
+        </div>
+
+        <div class="mini-checklist">
+          <label><input type="checkbox" id="muteToggle"> 靜音提示音</label>
+          <label><input type="checkbox" id="autoNext"> 自動進入下一段</label>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section">
+      <div class="container grid two">
+        <div>
+          <h3>About Us</h3>
+          <p><b>Crastina</b> 源自拉丁文 <i>crastinus</i>，意為「明天的」。我們重賦予它在品牌語境中的新定義：<br><br>
+          拖延不是懶惰，而是有意識的調整步調——把明天的時間留給今天的你，把信任交給明天依舊努力的自己。</p>
+        </div>
+        <div class="about-card">
+          <ul>
+            <li>我們為「願意暫停的人」打造喘息空間</li>
+            <li>用五感設計，讓人「想停下」</li>
+            <li>一個按鈕，取回節奏主導權</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Rite System -->
+    <section class="section alt">
+      <div class="container">
+        <h3>Rite System ｜ 三段式情緒轉檔</h3>
+        <ol class="steps">
+          <li><b>Fuck Half</b>（果斷放下）</li>
+          <li><b>Crastina</b>（沉澱重整）</li>
+          <li><b>Luck Help</b>（放手隨遇而安）</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Join -->
+    <section class="section">
+      <div class="container">
+        <h3>How to Join</h3>
+        <p>Crastina Timer 是你的節奏掌管器，而非生產力監控。選擇時間，按下 <b>CRASTINA</b> 按鈕，你即開始 Blank Ritual。</p>
+        <ul class="bullets">
+          <li>專注模式：排除內耗，將能量對焦。這個倒數，你只對自己負責。</li>
+          <li>休息模式：進入 Blank Rituals，在這段時間，不需向任何人解釋你的安靜。</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <small>© <span id="year"></span> Crastina. All rights reserved.</small>
+    </div>
+  </footer>
+
+  <audio id="bell" preload="auto">
+    <source src="data:audio/mp3;base64,//uQZAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA..." type="audio/mpeg">
+  </audio>
+  <script src="./script.js"></script>
+</body>
+</html>
